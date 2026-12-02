@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Orange cat mascot">
+  <title>Orange cat mascot</title>
+  <g fill="none" stroke="#1F2937" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M196 236c26-6 34-30 20-44-10-10-26-4-26 8" fill="#F2A25C"/>
+    <path d="M78 232c0-44 14-72 42-72s42 28 42 72z" fill="#F2A25C"/>
+    <path d="M74 96 66 54l34 22z" fill="#F2A25C"/>
+    <path d="M166 96l8-42-34 22z" fill="#F2A25C"/>
+    <circle cx="120" cy="112" r="56" fill="#F2A25C"/>
+  </g>
+  <path d="M78 88 74 66l20 13z" fill="#F7C08A"/>
+  <path d="M162 88l4-22-20 13z" fill="#F7C08A"/>
+  <circle cx="99" cy="108" r="15" fill="#FFFFFF" stroke="#1F2937" stroke-width="5"/>
+  <circle cx="141" cy="108" r="15" fill="#FFFFFF" stroke="#1F2937" stroke-width="5"/>
+  <circle cx="99" cy="110" r="6" fill="#1F2937"/>
+  <circle cx="141" cy="110" r="6" fill="#1F2937"/>
+  <path d="M120 124l-7 8h14z" fill="#E8794A" stroke="#1F2937" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M120 132v6M120 138c-4 8-12 8-16 2M120 138c4 8 12 8 16 2" fill="none" stroke="#1F2937" stroke-width="4" stroke-linecap="round"/>
+  <path d="M86 122H64M86 132l-20 6M154 122h22M154 132l20 6" fill="none" stroke="#1F2937" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="96" cy="240" rx="16" ry="10" fill="#F2A25C" stroke="#1F2937" stroke-width="5"/>
+  <ellipse cx="144" cy="240" rx="16" ry="10" fill="#F2A25C" stroke="#1F2937" stroke-width="5"/>
+</svg>
