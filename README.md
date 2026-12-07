@@ -11,7 +11,6 @@
   <a href="mailto:akhtersadaf341@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
   <a href="https://github.com/SadafAAnsari"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
   <img src="./assets/badges/location.svg" alt="Lalitpur, Nepal" />
-  <img src="https://komarev.com/ghpvc/?username=SadafAAnsari&amp;style=for-the-badge&amp;color=22D3EE&amp;label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
