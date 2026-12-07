@@ -47,22 +47,22 @@
       <text x="648" y="112" class="sans" font-size="12.5" fill="#C9D1D9">Python</text>
       <rect x="752" y="103" width="208" height="8" rx="4" fill="#16233A"/>
       <rect x="752" y="103" width="208.0" height="8" rx="4" fill="#3776AB"/>
-      <text x="1008" y="112" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">49.0%</text>
+      <text x="1008" y="112" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">49.4%</text>
       <text x="648" y="139" class="sans" font-size="12.5" fill="#C9D1D9">TypeScript</text>
       <rect x="752" y="130" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="130" width="135.4" height="8" rx="4" fill="#3178C6"/>
-      <text x="1008" y="139" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">31.9%</text>
+      <rect x="752" y="130" width="133.3" height="8" rx="4" fill="#3178C6"/>
+      <text x="1008" y="139" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">31.7%</text>
       <text x="648" y="166" class="sans" font-size="12.5" fill="#C9D1D9">HTML</text>
       <rect x="752" y="157" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="157" width="21.8" height="8" rx="4" fill="#E34C26"/>
+      <rect x="752" y="157" width="21.5" height="8" rx="4" fill="#E34C26"/>
       <text x="1008" y="166" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">5.1%</text>
       <text x="648" y="193" class="sans" font-size="12.5" fill="#C9D1D9">PowerShell</text>
       <rect x="752" y="184" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="184" width="20.2" height="8" rx="4" fill="#4B9CD3"/>
-      <text x="1008" y="193" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.8%</text>
+      <rect x="752" y="184" width="19.9" height="8" rx="4" fill="#4B9CD3"/>
+      <text x="1008" y="193" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.7%</text>
       <text x="648" y="220" class="sans" font-size="12.5" fill="#C9D1D9">C++</text>
       <rect x="752" y="211" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="211" width="19.2" height="8" rx="4" fill="#F34B7D"/>
+      <rect x="752" y="211" width="18.9" height="8" rx="4" fill="#F34B7D"/>
       <text x="1008" y="220" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.5%</text>
   </g>
 </svg>
