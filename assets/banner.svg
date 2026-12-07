@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sadaf Akhtar Ansari - Cyber Security and Digital Forensics">
+  <title>Sadaf Akhtar Ansari - Cyber Security and Digital Forensics</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A12"/>
+      <stop offset="0.55" stop-color="#0B1524"/>
+      <stop offset="1" stop-color="#08202B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#16243A" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1200" height="340" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace; }
+      .sans { font-family: "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .sweep { transform-origin: 1010px 168px; animation: spin 7s linear infinite; }
+      .blink { animation: blink 2.4s ease-in-out infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)" opacity="0.55"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
+
+    <!-- radar -->
+    <g transform="translate(1010 168)" fill="none" stroke="url(#accent)">
+      <circle r="128" stroke-width="1" opacity="0.16"/>
+      <circle r="88" stroke-width="1" opacity="0.24"/>
+      <circle r="48" stroke-width="1" opacity="0.34"/>
+      <circle r="6" fill="#22D3EE" stroke="none"/>
+      <path d="M-140 0H140M0-140V140" stroke-width="1" opacity="0.14"/>
+      <g class="sweep">
+        <path d="M0 0L120 -42A128 128 0 0 1 128 0Z" fill="#22D3EE" opacity="0.10" stroke="none"/>
+        <path d="M0 0H128" stroke="#34D399" stroke-width="2" opacity="0.85"/>
+      </g>
+      <circle r="4" cx="-62" cy="-34" fill="#34D399" stroke="none" class="blink"/>
+      <circle r="3" cx="38" cy="58" fill="#A78BFA" stroke="none" class="blink"/>
+    </g>
+
+    <!-- left content -->
+    <g class="mono" font-size="13" letter-spacing="3.4" fill="#22D3EE">
+      <text x="72" y="92">CYBER SECURITY &#183; DIGITAL FORENSICS</text>
+    </g>
+
+    <text x="70" y="162" class="sans" font-size="60" font-weight="700" fill="#F8FAFC" letter-spacing="-1.2">Sadaf Akhtar Ansari</text>
+
+    <text x="72" y="203" class="sans" font-size="18" fill="#93A4B8">Ethical hacking &#183; incident response &#183; Linux &#183; secure tooling</text>
+
+    <!-- chips -->
+    <g class="mono" font-size="12.5" fill="#C3D2E4">
+      <rect x="72" y="238" width="152" height="34" rx="17" fill="#0D1A2B" stroke="#1E3A5F"/>
+      <text x="148" y="260" text-anchor="middle">Lalitpur, Nepal</text>
+
+      <rect x="238" y="238" width="182" height="34" rx="17" fill="#0D1A2B" stroke="#1E3A5F"/>
+      <text x="329" y="260" text-anchor="middle">The British College</text>
+
+      <rect x="434" y="238" width="142" height="34" rx="17" fill="#0D1A2B" stroke="#1E3A5F"/>
+      <text x="505" y="260" text-anchor="middle">Class of 2027</text>
+    </g>
+
+    <!-- status -->
+    <g class="mono" font-size="12" fill="#34D399">
+      <circle cx="612" cy="255" r="4.5" fill="#34D399" class="blink"/>
+      <text x="626" y="260">open to internships</text>
+    </g>
+
+    <rect x="0" y="332" width="1200" height="8" fill="url(#accent)" opacity="0.9"/>
+  </g>
+</svg>
