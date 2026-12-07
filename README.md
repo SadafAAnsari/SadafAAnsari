@@ -7,10 +7,10 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="https://img.shields.io/badge/LinkedIn-Sadaf%20Akhtar%20Ansari-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:akhtersadaf341@gmail.com"><img src="https://img.shields.io/badge/Email-akhtersadaf341%40gmail.com-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/SadafAAnsari"><img src="https://img.shields.io/badge/GitHub-SadafAAnsari-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Lalitpur-Nepal-1F2937?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=22D3EE" alt="Lalitpur, Nepal" />
+  <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:akhtersadaf341@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
+  <a href="https://github.com/SadafAAnsari"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
+  <img src="./assets/badges/location.svg" alt="Lalitpur, Nepal" />
   <img src="https://komarev.com/ghpvc/?username=SadafAAnsari&amp;style=for-the-badge&amp;color=22D3EE&amp;label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -62,39 +62,39 @@ since 2021 · still learning
 
 **Security & digital forensics**
 
-![Autopsy](https://img.shields.io/badge/Autopsy-5B21B6?style=flat-square)
-![FTK Imager](https://img.shields.io/badge/FTK%20Imager-5B21B6?style=flat-square)
-![RegRipper](https://img.shields.io/badge/RegRipper-5B21B6?style=flat-square)
-![SAMDump2](https://img.shields.io/badge/SAMDump2-5B21B6?style=flat-square)
-![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-5B21B6?style=flat-square)
-![HashCalc](https://img.shields.io/badge/HashCalc-5B21B6?style=flat-square)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-0E7490?style=flat-square&logo=owasp&logoColor=white)
+![Autopsy](./assets/badges/autopsy.svg)
+![FTK Imager](./assets/badges/ftk-imager.svg)
+![RegRipper](./assets/badges/regripper.svg)
+![SAMDump2](./assets/badges/samdump2.svg)
+![John the Ripper](./assets/badges/john-the-ripper.svg)
+![HashCalc](./assets/badges/hashcalc.svg)
+![OWASP ZAP](./assets/badges/owasp-zap.svg)
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-1D4ED8?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-1D4ED8?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-1D4ED8?style=flat-square&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1D4ED8?style=flat-square&logo=sqlite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1D4ED8?style=flat-square&logo=typescript&logoColor=white)
+![Python](./assets/badges/python.svg)
+![C](./assets/badges/c.svg)
+![C++](./assets/badges/cpp.svg)
+![HTML5](./assets/badges/html5.svg)
+![SQL](./assets/badges/sql.svg)
+![TypeScript](./assets/badges/typescript.svg)
 
 **Systems & networking**
 
-![Linux](https://img.shields.io/badge/Linux%20%28Ubuntu%20Server%29-047857?style=flat-square&logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-047857?style=flat-square&logo=windows&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco%20Networking-047857?style=flat-square&logo=cisco&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell%20%2F%20Bash-047857?style=flat-square&logo=gnubash&logoColor=white)
-![Networking](https://img.shields.io/badge/Network%20Troubleshooting-047857?style=flat-square&logo=wireshark&logoColor=white)
+![Linux](./assets/badges/linux.svg)
+![Windows](./assets/badges/windows.svg)
+![Cisco](./assets/badges/cisco.svg)
+![Bash](./assets/badges/bash.svg)
+![Networking](./assets/badges/networking.svg)
 
 **Project & web stack**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-7C3AED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7C3AED?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-7C3AED?style=flat-square&logo=githubactions&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=flat-square&logo=sqlite&logoColor=white)
+![FastAPI](./assets/badges/fastapi.svg)
+![React](./assets/badges/react.svg)
+![Docker](./assets/badges/docker.svg)
+![Git](./assets/badges/git.svg)
+![GitHub Actions](./assets/badges/github-actions.svg)
+![SQLite](./assets/badges/sqlite.svg)
 
 **Ways of working** — problem solving · analytical thinking · communication · teamwork · leadership & mentoring · workshop and event coordination
 
@@ -154,9 +154,9 @@ Focus areas: digital forensics, ethical hacking, Linux system administration, ne
 
 ### 🛰️ SENTINELAI — LLM-assisted web security scanner
 
-[![Repository](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-)
+[![Repository](./assets/badges/source.svg)](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-)
 [![CI](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-/actions/workflows/ci.yml/badge.svg)](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-/actions/workflows/ci.yml)
-[![Tests](https://img.shields.io/badge/tests-186%20passing-34D399?style=flat-square)](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-/actions/workflows/ci.yml)
+[![Tests](./assets/badges/tests.svg)](https://github.com/SadafAAnsari/LLM-web-scanning-Tool-/actions/workflows/ci.yml)
 
 A **passive, non-destructive** web application security scanner that completes an assessment inside a hard
 **55-second** budget. It crawls within an explicit scope, runs deterministic checks, maps the attack surface,
@@ -213,8 +213,8 @@ usable form flow.
 I'm always happy to talk about forensics, Linux, CTFs or student security communities.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:akhtersadaf341@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="./assets/badges/connect-linkedin.svg" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:akhtersadaf341@gmail.com"><img src="./assets/badges/say-hello.svg" alt="Email me" /></a>
 </p>
 
 ---
@@ -227,7 +227,7 @@ I'd be happy to receive any feedback or code reviews that can help me improve �
 
 <div align="center">
 
-[![Follow](https://img.shields.io/github/followers/SadafAAnsari?label=Follow&style=social)](https://github.com/SadafAAnsari?tab=followers)
+[![Follow](./assets/badges/follow.svg)](https://github.com/SadafAAnsari?tab=followers)
 
 <img src="./assets/cat.svg" width="200" alt="Orange cat mascot">
 
