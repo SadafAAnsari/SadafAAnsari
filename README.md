@@ -189,10 +189,6 @@ usable form flow.
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=SadafAAnsari&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=34D399&amp;currStreakLabel=22D3EE&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub streak" />
-</div>
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/SadafAAnsari/SadafAAnsari/output/snake.svg" alt="Contribution snake" width="100%" />
 </div>
 
