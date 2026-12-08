@@ -18,7 +18,7 @@
     <rect width="1040" height="250" fill="none" stroke="#1E293B"/>
 
     <text x="32" y="40" class="mono" font-size="12" letter-spacing="3" fill="#22D3EE">GITHUB AT A GLANCE</text>
-    <text x="1008" y="40" class="mono" font-size="10.5" text-anchor="end" fill="#5B6B82">updated 2026-12-07 · live from the GitHub API</text>
+    <text x="1008" y="40" class="mono" font-size="10.5" text-anchor="end" fill="#5B6B82">updated 2026-12-08 · live from the GitHub API</text>
 
     <g>
       <rect x="32" y="66" width="132" height="94" rx="12" fill="#0F1A2E" stroke="#1E293B"/>
@@ -32,12 +32,12 @@
     </g>
     <g>
       <rect x="320" y="66" width="132" height="94" rx="12" fill="#0F1A2E" stroke="#1E293B"/>
-      <text x="338" y="110" class="sans" font-size="30" font-weight="700" fill="#34D399">1</text>
+      <text x="338" y="110" class="sans" font-size="30" font-weight="700" fill="#34D399">2</text>
       <text x="338" y="138" class="mono" font-size="10" letter-spacing="1.7" fill="#7C8DA6">FOLLOWERS</text>
     </g>
     <g>
       <rect x="464" y="66" width="132" height="94" rx="12" fill="#0F1A2E" stroke="#1E293B"/>
-      <text x="482" y="110" class="sans" font-size="30" font-weight="700" fill="#A78BFA">12</text>
+      <text x="482" y="110" class="sans" font-size="30" font-weight="700" fill="#A78BFA">82</text>
       <text x="482" y="138" class="mono" font-size="10" letter-spacing="1.7" fill="#7C8DA6">CONTRIBUTIONS</text>
     </g>
 
@@ -47,22 +47,22 @@
       <text x="648" y="112" class="sans" font-size="12.5" fill="#C9D1D9">Python</text>
       <rect x="752" y="103" width="208" height="8" rx="4" fill="#16233A"/>
       <rect x="752" y="103" width="208.0" height="8" rx="4" fill="#3776AB"/>
-      <text x="1008" y="112" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">49.4%</text>
+      <text x="1008" y="112" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">54.4%</text>
       <text x="648" y="139" class="sans" font-size="12.5" fill="#C9D1D9">TypeScript</text>
       <rect x="752" y="130" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="130" width="133.3" height="8" rx="4" fill="#3178C6"/>
-      <text x="1008" y="139" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">31.7%</text>
+      <rect x="752" y="130" width="108.2" height="8" rx="4" fill="#3178C6"/>
+      <text x="1008" y="139" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">28.3%</text>
       <text x="648" y="166" class="sans" font-size="12.5" fill="#C9D1D9">HTML</text>
       <rect x="752" y="157" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="157" width="21.5" height="8" rx="4" fill="#E34C26"/>
-      <text x="1008" y="166" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">5.1%</text>
+      <rect x="752" y="157" width="17.4" height="8" rx="4" fill="#E34C26"/>
+      <text x="1008" y="166" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.6%</text>
       <text x="648" y="193" class="sans" font-size="12.5" fill="#C9D1D9">PowerShell</text>
       <rect x="752" y="184" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="184" width="19.9" height="8" rx="4" fill="#4B9CD3"/>
-      <text x="1008" y="193" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.7%</text>
+      <rect x="752" y="184" width="17.3" height="8" rx="4" fill="#4B9CD3"/>
+      <text x="1008" y="193" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.5%</text>
       <text x="648" y="220" class="sans" font-size="12.5" fill="#C9D1D9">C++</text>
       <rect x="752" y="211" width="208" height="8" rx="4" fill="#16233A"/>
-      <rect x="752" y="211" width="18.9" height="8" rx="4" fill="#F34B7D"/>
-      <text x="1008" y="220" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.5%</text>
+      <rect x="752" y="211" width="15.3" height="8" rx="4" fill="#F34B7D"/>
+      <text x="1008" y="220" class="mono" font-size="11" text-anchor="end" fill="#7C8DA6">4.0%</text>
   </g>
 </svg>
