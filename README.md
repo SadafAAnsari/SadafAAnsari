@@ -215,6 +215,7 @@ usable form flow.
 ## 🎯 Right now
 
 - 🔭 **Building** SENTINELAI — hardening scope control and report quality
+- 🎮 **Shipped** NEON MAZE — a zero-dependency 3D maze you can play in the browser
 - 📚 **Studying** detection engineering, network defence and malware analysis
 - 🧪 **Practising** DFIR workflows on lab images and CTF challenges
 - 🤝 **Looking for** an internship where I can do real security operations work
