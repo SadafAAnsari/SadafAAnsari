@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="20" viewBox="0 0 132 20" role="img" aria-label="Play NEON MAZE">
+  <title>Play NEON MAZE</title>
+  <rect width="132" height="20" rx="3" fill="#0D9488" stroke="#0B7C72" stroke-width="1"/>
+  <g transform="translate(8 4) scale(0.5)" fill="#FFFFFF">
+    <path d="M6 3.5 21 12 6 20.5V3.5Z"/>
+  </g>
+  <text x="26" y="13.6" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#FFFFFF">Play NEON MAZE</text>
+</svg>
