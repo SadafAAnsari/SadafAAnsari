@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>
   <a href="mailto:akhtersadaf341@gmail.com"><img src="./assets/badges/email.svg" alt="Email" /></a>
   <a href="https://github.com/SadafAAnsari"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
+  <a href="https://www.buymeacoffee.com/sadafakhtaransari"><img src="./assets/badges/buy-me-a-coffee.svg" alt="Buy me a coffee" /></a>
   <img src="./assets/badges/location.svg" alt="Lalitpur, Nepal" />
 </p>
 
@@ -165,7 +166,24 @@ turns findings into a prioritised remediation plan and exports HTML/PDF reports.
 
 - Mandatory authorisation attestation, scope guard, SSRF and DNS-rebinding protections
 - AI triage with schema-validated JSON and a deterministic fallback — no invented evidence
-- 186 backend tests, GitHub Actions CI and published container images
+- 547 backend tests, GitHub Actions CI and containerised deployment
+
+### 🎮 NEON MAZE — a 3D maze in a single HTML file
+
+<a href="https://sadafaansari.github.io/3d-maze/"><img src="./assets/3d-maze-hero.jpg" alt="NEON MAZE gameplay: a neon corridor with a glowing portal at the end" width="100%" /></a>
+
+[![Play NEON MAZE](./assets/badges/play-now.svg)](https://sadafaansari.github.io/3d-maze/)
+[![Source](./assets/badges/source.svg)](https://github.com/SadafAAnsari/3d-maze)
+
+A first-person maze game rendered by a **hand-written raycasting engine** — no libraries, no assets, no
+network. Seeded maze generation, BFS-driven shard placement, a perspective floor grid and touch controls,
+all inline in one file that runs offline.
+
+`JavaScript` `Canvas 2D` `Raycasting` `Procedural generation` `GitHub Pages`
+
+- DDA wall casting with a per-column depth buffer, so sprites occlude correctly
+- World grid lines projected as straight screen lines — perspective floors without per-pixel casting
+- Recursive-backtracker mazes with a braiding pass, plus a three-shard objective and level progression
 
 ### 🔎 Hunter XP — Digital Forensics Case Investigation
 `Dec 2024 – Jan 2025`
@@ -210,6 +228,17 @@ I'm always happy to talk about forensics, Linux, CTFs or student security commun
 <p align="left">
   <a href="https://www.linkedin.com/in/sadaf-akhtar-ansari-5276522b1/"><img src="./assets/badges/connect-linkedin.svg" alt="Connect on LinkedIn" /></a>
   <a href="mailto:akhtersadaf341@gmail.com"><img src="./assets/badges/say-hello.svg" alt="Email me" /></a>
+</p>
+
+---
+
+## ☕ Buy me a coffee
+
+If something here saved you time — a scanner you could build on, a forensics workflow, or just the maze —
+you can buy me a coffee. It goes straight into books, lab hardware and late-night CTF sessions.
+
+<p align="left">
+  <a href="https://www.buymeacoffee.com/sadafakhtaransari"><img src="./assets/badges/buy-me-a-coffee.svg" alt="Buy me a coffee" /></a>
 </p>
 
 ---
