@@ -18,7 +18,7 @@
     <rect width="1040" height="250" fill="none" stroke="#1E293B"/>
 
     <text x="32" y="40" class="mono" font-size="12" letter-spacing="3" fill="#22D3EE">GITHUB AT A GLANCE</text>
-    <text x="1008" y="40" class="mono" font-size="10.5" text-anchor="end" fill="#5B6B82">updated 2026-12-10 · live from the GitHub API</text>
+    <text x="1008" y="40" class="mono" font-size="10.5" text-anchor="end" fill="#5B6B82">updated 2026-12-11 · live from the GitHub API</text>
 
     <g>
       <rect x="32" y="66" width="132" height="94" rx="12" fill="#0F1A2E" stroke="#1E293B"/>
